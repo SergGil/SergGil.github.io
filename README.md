@@ -12,3 +12,5 @@ This repo only holds the host-level files that crawlers and AI agents look for a
 - `.nojekyll`: serve files as-is
 
 When the page text changes, update the dates in `index.html` (JSON-LD `dateModified` and both `<time>` elements) and `<lastmod>` in `sitemap.xml`.
+
+The JSON-LD `FAQPage` node's `mainEntity` repeats every visible `<h2>` question and its answer paragraphs word for word (search engines ignore FAQ markup that doesn't match the page). If you edit a question or answer, update it there too.
