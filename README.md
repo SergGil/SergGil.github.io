@@ -1,0 +1,14 @@
+# serggil.github.io
+
+Root site for `https://serggil.github.io/`, served by GitHub Pages from `main`.
+The app itself lives in [SergGil/vymova-app](https://github.com/SergGil/vymova-app) and is served at `/vymova-app/`.
+
+This repo only holds the host-level files that crawlers and AI agents look for at the domain root:
+
+- `index.html`: landing page about Vymova (plain HTML, JSON-LD shared with `/vymova-app/`)
+- `robots.txt`: crawl rules, `Content-Signal` and the sitemap location (applies to the whole host, `/vymova-app/` included)
+- `sitemap.xml`: canonical URLs for the root and the app
+- `llms.txt`: plain-text summary for AI assistants
+- `.nojekyll`: serve files as-is
+
+When the page text changes, update the dates in `index.html` (JSON-LD `dateModified` and both `<time>` elements) and `<lastmod>` in `sitemap.xml`.

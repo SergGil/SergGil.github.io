@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vymova — Vocabulary Trainer with Spaced Repetition</title>
+<meta name="description" content="Vymova is a free vocabulary trainer with spaced repetition: 10,741 English words, 25+ practice modes and an optional AI tutor. Works offline.">
+<meta name="author" content="Vymova">
+<link rel="canonical" href="https://serggil.github.io/">
+<link rel="alternate" type="text/markdown" href="https://serggil.github.io/llms.txt" title="llms.txt">
+<link rel="icon" type="image/png" href="https://serggil.github.io/vymova-app/icon-192.png">
+<meta name="theme-color" content="#f7f4ef">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vymova">
+<meta property="og:title" content="Vymova — Vocabulary Trainer with Spaced Repetition">
+<meta property="og:description" content="Free vocabulary trainer with spaced repetition: 10,741 English words, 25+ practice modes and an optional AI tutor.">
+<meta property="og:url" content="https://serggil.github.io/">
+<meta property="og:image" content="https://serggil.github.io/vymova-app/icon-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Vymova — Vocabulary Trainer with Spaced Repetition">
+<meta name="twitter:description" content="Free vocabulary trainer with spaced repetition: 10,741 English words, 25+ practice modes and an optional AI tutor.">
+<meta name="twitter:image" content="https://serggil.github.io/vymova-app/icon-512.png">
+<!-- Same entity @ids as https://serggil.github.io/vymova-app/ uses, so both pages describe one Vymova.
+     When editing the page text, bump datePublished/dateModified below and the <time> elements. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://serggil.github.io/vymova-app/#org",
+      "name": "Vymova",
+      "url": "https://serggil.github.io/vymova-app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://serggil.github.io/vymova-app/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": ["https://github.com/SergGil/vymova-app"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://serggil.github.io/#website",
+      "name": "Vymova",
+      "url": "https://serggil.github.io/",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://serggil.github.io/vymova-app/#org" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://serggil.github.io/#webpage",
+      "url": "https://serggil.github.io/",
+      "name": "Vymova — Vocabulary Trainer with Spaced Repetition",
+      "isPartOf": { "@id": "https://serggil.github.io/#website" },
+      "about": { "@id": "https://serggil.github.io/vymova-app/#app" },
+      "author": { "@id": "https://serggil.github.io/vymova-app/#org" },
+      "publisher": { "@id": "https://serggil.github.io/vymova-app/#org" },
+      "inLanguage": "en",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://serggil.github.io/vymova-app/#app",
+      "name": "Vymova",
+      "url": "https://serggil.github.io/vymova-app/",
+      "description": "Free vocabulary trainer with spaced repetition: 10,741 English words, phrases and idioms, fully translated into Ukrainian and 40 other languages, with more than 25 practice modes and an optional AI tutor.",
+      "image": "https://serggil.github.io/vymova-app/icon-512.png",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@id": "https://serggil.github.io/vymova-app/#org" },
+      "publisher": { "@id": "https://serggil.github.io/vymova-app/#org" },
+      "datePublished": "2026-06-03"
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f7f4ef;
+    --card: #ffffff;
+    --text: #1a1612;
+    --text2: #5b5348;
+    --accent: #2d5a3d;
+    --accent-text: #ffffff;
+    --border: #e8e3dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1a1a2e;
+      --card: #16213e;
+      --text: #e0e0e0;
+      --text2: #9aa0b4;
+      --accent: #4ecca3;
+      --accent-text: #10251c;
+      --border: #2a2a4a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+  header img { width: 56px; height: 56px; border-radius: 14px; }
+  .brand { font-weight: 700; font-size: 1.1rem; letter-spacing: 0.02em; }
+  h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 14px; }
+  .lead { font-size: 1.1rem; color: var(--text2); margin: 0 0 24px; }
+  .cta {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--accent-text);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: 10px;
+  }
+  .cta:hover, .cta:focus-visible { filter: brightness(1.08); }
+  .updated { color: var(--text2); font-size: 0.88rem; margin: 18px 0 8px; }
+  h2 {
+    font-size: 1.15rem;
+    margin: 36px 0 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  p, li { font-size: 0.98rem; }
+  p { margin: 0 0 12px; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 6px; }
+  footer { margin-top: 48px; color: var(--text2); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="https://serggil.github.io/vymova-app/icon-192.png" alt="" width="56" height="56">
+      <span class="brand">Vymova</span>
+    </header>
+
+    <main>
+      <h1>Vymova: learn vocabulary with spaced repetition</h1>
+      <p class="lead">Vymova is a free vocabulary trainer that runs in your browser. It brings each word back just
+        before you would forget it, so a few minutes a day turn into words you keep.</p>
+      <a class="cta" href="https://serggil.github.io/vymova-app/">Open Vymova</a>
+      <p class="updated">Updated <time datetime="2026-11-26">26 November 2026</time></p>
+
+      <h2>What is Vymova?</h2>
+      <p>Vymova is a flashcard web app built on 10,741 English words, phrases and idioms. Each card comes with a
+        translation, an English example sentence and an IPA transcription.</p>
+
+      <h2>Who is Vymova for?</h2>
+      <p>Anyone building a large English vocabulary. The full word list is translated into Ukrainian and 40 other
+        languages, so you can study from your own language, and about 95 more have shorter starter lists.</p>
+      <p>The app itself can be switched to English, Ukrainian, German, Spanish, French, Italian or Portuguese.</p>
+
+      <h2>How does Vymova help you remember words?</h2>
+      <p>It uses spaced repetition. Words you answer correctly come back after growing intervals, words you miss
+        return sooner, and a daily counter shows how many reviews are due.</p>
+
+      <h2>How can you practise in Vymova?</h2>
+      <p>Pick from more than 25 modes: flashcards, quizzes, typing, listening and dictation, games like matching
+        pairs, word scramble and spelling bee, a timed tempo round, sentence building, reading and a daily
+        challenge.</p>
+
+      <h2>Is there an AI tutor?</h2>
+      <p>Yes, optionally. Vymova can chat with you as a tutor, run spoken role-play conversations and generate
+        short stories. These AI features are off by default and only run when you open them.</p>
+
+      <h2>Can you learn with friends?</h2>
+      <p>Yes. Start a word duel, share its short code with a friend, and you both answer the same set of words to
+        see who scores higher.</p>
+
+      <h2>Does Vymova need an account or cost money?</h2>
+      <p>No to both. Vymova is free, shows no ads and needs no sign-up. Progress stays on your device, and optional
+        cloud sync uses a random code instead of an email or name.</p>
+
+      <h2>Does Vymova work offline?</h2>
+      <p>Yes. Vymova is a progressive web app: install it from your browser on a phone or computer, and after the
+        first visit the core trainer keeps working without an internet connection.</p>
+
+      <h2>Links</h2>
+      <nav aria-label="Vymova links">
+        <ul>
+          <li><a href="https://serggil.github.io/vymova-app/">Vymova app</a>: start practising</li>
+          <li><a href="https://serggil.github.io/vymova-app/privacy.html">Privacy policy</a>: what is stored, cloud
+            sync, AI features and analytics</li>
+          <li><a href="https://serggil.github.io/llms.txt">llms.txt</a>: a plain-text summary for AI assistants</li>
+          <li><a href="https://github.com/SergGil/vymova-app">Source code on GitHub</a></li>
+        </ul>
+      </nav>
+    </main>
+
+    <footer>© 2026 Vymova · Updated <time datetime="2026-11-26">26 November 2026</time></footer>
+  </div>
+</body>
+</html>
