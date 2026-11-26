@@ -10,6 +10,7 @@ This repo only holds the host-level files that crawlers and AI agents look for a
 - `sitemap.xml`: canonical URLs for the root and the app
 - `llms.txt`: plain-text summary for AI assistants
 - `.nojekyll`: serve files as-is
+- `google61fcf92309bca5ac.html`: Google Search Console ownership verification for https://serggil.github.io/ (Google re-checks it, never delete)
 
 When the page text changes, update the dates in `index.html` (JSON-LD `dateModified` and both `<time>` elements) and `<lastmod>` in `sitemap.xml`.
 
